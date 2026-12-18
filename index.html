@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="golden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, Beautiful World — Wayfinder</title>
+  <meta
+    name="description"
+    content="A calm, luminous Hello Beautiful World experience crafted for Wayfinder on GitHub Pages."
+  />
+  <meta property="og:title" content="Hello, Beautiful World — Wayfinder" />
+  <meta
+    property="og:description"
+    content="A calm, luminous Hello Beautiful World experience crafted for Wayfinder on GitHub Pages."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23FAF7F2' stroke='%23C86D44' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23C86D44'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand" id="brand-link">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Wayfinder</span>
+    </a>
+
+    <nav class="light-switcher" aria-label="Atmosphere time of day">
+      <button type="button" class="light-btn" data-theme-btn="dawn" id="btn-dawn">Dawn</button>
+      <button type="button" class="light-btn" data-theme-btn="noon" id="btn-noon">Noon</button>
+      <button type="button" class="light-btn is-active" data-theme-btn="golden" id="btn-golden">Golden Hour</button>
+      <button type="button" class="light-btn" data-theme-btn="twilight" id="btn-twilight">Twilight</button>
+    </nav>
+  </header>
+
+  <main id="top" class="hero">
+    <section class="hero-content" aria-labelledby="main-heading">
+      <p class="eyebrow" id="greeting-meta">
+        <span id="greeting-language">English</span>
+        <span class="separator" aria-hidden="true">/</span>
+        <span id="local-clock">--:--</span>
+      </p>
+
+      <h1 id="main-heading" class="hero-title">
+        Hello, <em id="greeting-emphasis">beautiful</em> world.
+      </h1>
+
+      <p class="hero-subtitle" id="greeting-translation">
+        Every quiet horizon begins with a single step outward.
+      </p>
+
+      <div class="hero-actions">
+        <button type="button" class="primary-btn" id="btn-next-greeting">
+          <span>Another language</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <button type="button" class="secondary-btn" id="btn-ripple">
+          Send a warm ripple
+        </button>
+      </div>
+    </section>
+
+    <section class="note-strip" aria-label="Moments">
+      <article class="note-item">
+        <span class="note-index">01</span>
+        <h2 class="note-title">Clear sky</h2>
+        <p class="note-copy">Built with semantic HTML, tailored CSS, and zero unnecessary weight.</p>
+      </article>
+      <article class="note-item">
+        <span class="note-index">02</span>
+        <h2 class="note-title">Living light</h2>
+        <p class="note-copy">Shift between Dawn, Noon, Golden Hour, and Twilight—or click anywhere to send a ripple.</p>
+      </article>
+      <article class="note-item">
+        <span class="note-index">03</span>
+        <h2 class="note-title">Open horizon</h2>
+        <p class="note-copy">Published directly from <code>thejanevela/wayfinder</code> via GitHub Pages.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Crafted with care for <strong>thejanevela/wayfinder</strong></p>
+    <p class="footer-status" id="ripple-counter">0 ripples sent today</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
